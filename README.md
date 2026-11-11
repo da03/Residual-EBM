@@ -7,11 +7,11 @@ The training and evaluation scripts can be found in [REBM.ipynb](REBM.ipynb). We
 ## Citation
 
 ```
-@inproceedings{deng2019residual,
+@inproceedings{deng2020residual,
   title={Residual Energy-Based Models for Text Generation},
   author={Deng, Yuntian and Bakhtin, Anton and Ott, Myle and Szlam, Arthur and Ranzato, Marc'Aurelio},
   booktitle={International Conference on Learning Representations},
-  year={2019}
+  year={2020}
 }
 
 @article{bakhtin2021residual,
